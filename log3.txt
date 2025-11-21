@@ -1,0 +1,114 @@
+ExeStack:
+bool a
+int v
+a = true
+(IFa) THEN(v = 2) ELSE(v = 3))
+Print(v)
+
+SymTable:
+Out:
+FileTable:
+---------------------------
+ExeStack:
+bool a
+int v
+a = true
+(IFa) THEN(v = 2) ELSE(v = 3))
+Print(v)
+
+SymTable:
+Out:
+FileTable:
+---------------------------
+ExeStack:
+int v
+a = true
+(IFa) THEN(v = 2) ELSE(v = 3))
+Print(v)
+
+SymTable:
+a --> false
+Out:
+FileTable:
+---------------------------
+ExeStack:
+int v
+a = true
+(IFa) THEN(v = 2) ELSE(v = 3))
+Print(v)
+
+SymTable:
+a --> false
+Out:
+FileTable:
+---------------------------
+ExeStack:
+a = true
+(IFa) THEN(v = 2) ELSE(v = 3))
+Print(v)
+
+SymTable:
+a --> false
+v --> 0
+Out:
+FileTable:
+---------------------------
+ExeStack:
+a = true
+(IFa) THEN(v = 2) ELSE(v = 3))
+Print(v)
+
+SymTable:
+a --> false
+v --> 0
+Out:
+FileTable:
+---------------------------
+ExeStack:
+(IFa) THEN(v = 2) ELSE(v = 3))
+Print(v)
+
+SymTable:
+a --> true
+v --> 0
+Out:
+FileTable:
+---------------------------
+ExeStack:
+(IFa) THEN(v = 2) ELSE(v = 3))
+Print(v)
+
+SymTable:
+a --> true
+v --> 0
+Out:
+FileTable:
+---------------------------
+ExeStack:
+v = 2
+Print(v)
+
+SymTable:
+a --> true
+v --> 0
+Out:
+FileTable:
+---------------------------
+ExeStack:
+Print(v)
+
+SymTable:
+a --> true
+v --> 2
+Out:
+FileTable:
+---------------------------
+ExeStack:
+
+SymTable:
+a --> true
+v --> 2
+Out:
+2
+FileTable:
+---------------------------
